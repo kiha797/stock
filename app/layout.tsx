@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "MACD 20·60·9와 무릎가격으로 점검하는 국내·미국 투자 워크스페이스",
   other: {
     "google-adsense-account": "ca-pub-2520258098503069",
+    "naver-site-verification": "3fb65b09de03dc88ae656e5043c5bcf9491be188",
   },
   icons: {
     icon: "/favicon.svg",
